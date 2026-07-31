@@ -1,0 +1,11 @@
+{
+  "platform": "static",
+  "app": "persian-code-team",
+  "output": "dist",
+  "build": {
+    "commands": [
+      "npm install",
+      "npm run build"
+    ]
+  }
+}
